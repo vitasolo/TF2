@@ -1,0 +1,35 @@
+header {
+    text-align: center;
+    background-color: black;
+    color: white;
+}
+
+header p {
+          color: red;
+}
+
+main p {
+        background-color: black;
+        color: white;
+}
+
+img{
+         width: 200px;
+}
+
+main table {
+            background-color: red;
+            color: black;
+
+}
+
+table td {
+          background-color: white;
+          border-radius: 20px;
+}
+
+footer p {
+    text-align: center;
+    background-color: black;
+    color: aquamarine;
+}
